@@ -1,0 +1,4 @@
+user_id,time_window,reconstruction_error,anomaly
+1,2025-01-17 09:00:00,0.19165437,False
+2,2025-01-17 10:00:00,1.0282716,True
+3,2025-01-17 03:00:00,0.76395494,False
